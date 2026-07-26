@@ -20,22 +20,28 @@ export function ServicesSection({ lead = false, limit }: ServicesSectionProps) {
   return (
     <SectionShell
       id="services"
-      tone="muted"
+      tone="sky"
       divider={lead ? "none" : "top"}
       className={lead ? "pt-16 sm:pt-20 lg:pt-24" : undefined}
     >
       <SectionHeader
-        eyebrow="Компетенции"
-        title="Услуги"
+        eyebrow="Что делаем"
+        title="Услуги с заботой о дворе и людях"
         description={
           isPreview
-            ? "Ключевые направления обслуживания. Полный перечень специалистов — на странице услуг."
-            : "Полный спектр специалистов и инженерных направлений для бесперебойной эксплуатации жилого фонда."
+            ? "Главные направления — от инженерии до зелёных зон. Полный список на странице услуг."
+            : "Инженерия, территория, чистота и поддержка 24/7 — чтобы дом жил спокойно, а двор радовал."
         }
       />
       <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
         {items.map((service, index) => {
           const Icon = service.icon;
+          const iconTone =
+            index % 3 === 0
+              ? "bg-sky/15 text-primary ring-sky/25 group-hover:bg-primary group-hover:text-white"
+              : index % 3 === 1
+                ? "bg-brand-accent/15 text-[#0b7a55] ring-brand-accent/25 group-hover:bg-brand-accent group-hover:text-brand-accent-foreground"
+                : "bg-sunny/15 text-[#c2410c] ring-sunny/25 group-hover:bg-sunny group-hover:text-white";
           return (
             <FadeIn key={service.title} delay={(index % 6) * 0.04}>
               <SurfaceCard
@@ -43,7 +49,9 @@ export function ServicesSection({ lead = false, limit }: ServicesSectionProps) {
                 className="group flex h-full flex-col p-6 lg:p-7"
               >
                 <div className="flex items-start justify-between gap-4">
-                  <div className="flex size-14 items-center justify-center rounded-full bg-primary/[0.07] text-primary ring-1 ring-primary/10 transition-colors duration-300 group-hover:bg-primary group-hover:text-white">
+                  <div
+                    className={`flex size-14 items-center justify-center rounded-2xl ring-1 transition-all duration-300 group-hover:rotate-3 group-hover:scale-105 ${iconTone}`}
+                  >
                     <Icon className="size-6 stroke-[1.5]" aria-hidden />
                   </div>
                   <Link

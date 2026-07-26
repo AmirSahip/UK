@@ -26,21 +26,24 @@ export function SectionHeader({
       {eyebrow ? (
         <div
           className={cn(
-            "flex items-center gap-3",
-            align === "center" && "justify-center"
+            "inline-flex items-center gap-2.5",
+            align === "center" && "mx-auto"
           )}
         >
-          <span className="h-px w-10 bg-brand-accent" aria-hidden />
-          <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted-foreground">
+          <span
+            className="size-2.5 rotate-45 bg-brand-accent shadow-[0_0_0_4px_rgba(30,201,138,0.18)]"
+            aria-hidden
+          />
+          <p className="text-[12px] font-semibold uppercase tracking-[0.14em] text-primary/80">
             {eyebrow}
           </p>
         </div>
       ) : null}
       <h2
         className={cn(
-          "font-semibold tracking-[-0.025em] text-primary",
+          "font-heading font-semibold tracking-[-0.03em] text-primary",
           eyebrow ? "mt-4" : "",
-          "text-[1.75rem] leading-[1.12] sm:text-4xl lg:text-[2.5rem]"
+          "text-[1.8rem] leading-[1.1] sm:text-4xl lg:text-[2.6rem]"
         )}
       >
         {title}
