@@ -31,7 +31,7 @@ export function CompanySection({ lead = false }: CompanySectionProps) {
   return (
     <SectionShell
       id="about"
-      tone="muted"
+      tone="sky"
       divider={lead ? "none" : "top"}
       className={lead ? "pt-16 sm:pt-20 lg:pt-24" : undefined}
     >

@@ -14,9 +14,10 @@ export function SurfaceCard({
   return (
     <Component
       className={cn(
-        "rounded-lg border border-border bg-white shadow-sm",
+        "rounded-2xl border border-white/90 bg-white/90",
+        "shadow-[0_12px_32px_-20px_rgba(14,92,168,0.35)]",
         "transition-[transform,box-shadow,border-color] duration-300 ease-out",
-        "hover:-translate-y-1 hover:border-primary/20 hover:shadow-lg hover:shadow-primary/[0.05]",
+        "hover:-translate-y-1.5 hover:border-brand-accent/30 hover:shadow-[0_18px_40px_-18px_rgba(30,201,138,0.35)]",
         className
       )}
     >
@@ -26,4 +27,4 @@ export function SurfaceCard({
 }
 
 export const surfaceCardClassName =
-  "rounded-lg border border-border bg-white shadow-sm transition-[transform,box-shadow,border-color] duration-300 ease-out hover:-translate-y-0.5 hover:border-primary/15 hover:shadow-md";
+  "rounded-2xl border border-white/90 bg-white/90 shadow-[0_12px_32px_-20px_rgba(14,92,168,0.35)] transition-[transform,box-shadow,border-color] duration-300 ease-out hover:-translate-y-1 hover:border-brand-accent/25 hover:shadow-[0_16px_36px_-18px_rgba(30,201,138,0.3)]";

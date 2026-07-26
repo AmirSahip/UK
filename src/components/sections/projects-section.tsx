@@ -19,17 +19,17 @@ export function ProjectsSection({ lead = false, limit }: ProjectsSectionProps) {
   return (
     <SectionShell
       id="projects"
-      tone="default"
+      tone="mint"
       divider={lead ? "none" : "top"}
       className={lead ? "pt-16 sm:pt-20 lg:pt-24" : undefined}
     >
       <SectionHeader
         eyebrow="Объекты"
-        title="Наши объекты"
+        title="Дома, где уже живётся легче"
         description={
           isPreview
-            ? "Примеры жилых комплексов в Алматы и области, которые мы обслуживаем."
-            : "Жилые комплексы в Алматы и Алматинской области, где мы обеспечиваем эксплуатацию и сервис для жителей."
+            ? "Жилые комплексы в Алматы и области, которые мы обслуживаем каждый день."
+            : "Жилые комплексы в Алматы и области — с ухоженным двором и понятным сервисом для жителей."
         }
       />
       <div className="grid gap-6 sm:grid-cols-2 lg:gap-8 xl:grid-cols-3">

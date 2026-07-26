@@ -7,7 +7,7 @@ type SectionShellProps = {
   children: React.ReactNode;
   className?: string;
   containerClassName?: string;
-  tone?: "default" | "muted" | "subtle";
+  tone?: "default" | "muted" | "subtle" | "sky" | "mint" | "sun";
   divider?: "none" | "top";
 };
 
@@ -23,15 +23,19 @@ export function SectionShell({
     <section
       id={id}
       className={cn(
-        "py-20 sm:py-24 lg:py-32",
-        tone === "muted" && "bg-[#f3f5f8]",
-        tone === "subtle" && "bg-[#eef1f6]",
-        tone === "default" && "bg-white",
-        divider === "top" && "border-t border-border",
+        "relative overflow-hidden py-20 sm:py-24 lg:py-32",
+        tone === "default" && "bg-white/70",
+        tone === "muted" && "bg-atmosphere-sky",
+        tone === "subtle" && "bg-atmosphere-mint",
+        tone === "sky" && "bg-atmosphere-sky",
+        tone === "mint" && "bg-atmosphere-mint",
+        tone === "sun" && "bg-atmosphere-sun",
+        divider === "top" && "border-t border-border/70",
         className
       )}
     >
-      <Container className={containerClassName}>{children}</Container>
+      <div className="pointer-events-none absolute inset-0 bg-dot-grid opacity-40" aria-hidden />
+      <Container className={cn("relative", containerClassName)}>{children}</Container>
     </section>
   );
 }

@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, Phone, X } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 import { Container } from "@/components/layout/container";
 import { Button, buttonVariants } from "@/components/ui/button";
@@ -12,18 +12,42 @@ import { cn } from "@/lib/utils";
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const pathname = usePathname();
+  const isHome = pathname === "/";
+  const overHero = isHome && !scrolled && !open;
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 40);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  useEffect(() => {
+    setOpen(false);
+  }, [pathname]);
 
   const isActive = (href: string) =>
     href === "/" ? pathname === "/" : pathname.startsWith(href);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-border bg-white">
+    <header
+      className={cn(
+        "sticky top-0 z-50 transition-[background-color,border-color,box-shadow] duration-300",
+        overHero
+          ? "border-b border-transparent bg-transparent"
+          : "border-b border-border/80 bg-white/90 shadow-[0_8px_30px_-18px_rgba(14,92,168,0.35)] backdrop-blur-md"
+      )}
+    >
       <Container>
         <div className="flex h-14 items-center gap-4 lg:gap-6">
           <Link
             href="/"
-            className="shrink-0 text-[15px] font-semibold tracking-[-0.02em] text-primary"
+            className={cn(
+              "shrink-0 font-heading text-[15px] font-semibold tracking-[-0.02em] transition-colors",
+              overHero ? "text-white" : "text-primary"
+            )}
             onClick={() => setOpen(false)}
           >
             {siteConfig.name}
@@ -38,8 +62,14 @@ export function SiteHeader() {
                 key={item.href}
                 href={item.href}
                 className={cn(
-                  "shrink-0 text-[13px] font-medium transition-colors hover:text-primary",
-                  isActive(item.href) ? "text-primary" : "text-foreground/75"
+                  "shrink-0 text-[15px] font-semibold tracking-[-0.01em] transition-colors",
+                  overHero
+                    ? isActive(item.href)
+                      ? "text-white"
+                      : "text-white/75 hover:text-white"
+                    : isActive(item.href)
+                      ? "text-brand-accent"
+                      : "text-foreground/80 hover:text-primary"
                 )}
               >
                 {item.label}
@@ -50,7 +80,10 @@ export function SiteHeader() {
           <div className="ml-auto flex shrink-0 items-center gap-4 lg:gap-5 xl:gap-6">
             <a
               href={siteConfig.phoneHref}
-              className="hidden items-center gap-2 whitespace-nowrap text-[13px] font-medium tabular-nums text-primary lg:inline-flex"
+              className={cn(
+                "hidden items-center gap-2 whitespace-nowrap text-[13px] font-medium tabular-nums lg:inline-flex",
+                overHero ? "text-white" : "text-primary"
+              )}
             >
               <Phone className="size-3.5 shrink-0" aria-hidden />
               {siteConfig.phone}
@@ -59,7 +92,10 @@ export function SiteHeader() {
               href="/contacts"
               className={cn(
                 buttonVariants({ size: "sm" }),
-                "h-9 shrink-0 rounded-md px-4 text-[13px] font-semibold"
+                "h-9 shrink-0 rounded-xl px-4 text-[13px] font-semibold",
+                overHero
+                  ? "border-white/30 bg-sunny text-white hover:bg-[#ff8d5c]"
+                  : "bg-sunny text-white hover:bg-[#ff8d5c]"
               )}
             >
               Консультация
@@ -68,7 +104,7 @@ export function SiteHeader() {
               type="button"
               variant="ghost"
               size="icon"
-              className="lg:hidden"
+              className={cn("lg:hidden", overHero && "text-white hover:bg-white/10 hover:text-white")}
               aria-expanded={open}
               aria-label={open ? "Закрыть меню" : "Открыть меню"}
               onClick={() => setOpen((v) => !v)}
