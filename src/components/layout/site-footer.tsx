@@ -34,7 +34,7 @@ export function SiteFooter() {
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="text-[14px] text-white/75 transition-colors hover:text-sunny"
+                    className="text-[14px] text-white/75 transition-colors hover:text-brand-accent"
                   >
                     {item.label}
                   </Link>
@@ -49,12 +49,12 @@ export function SiteFooter() {
             </p>
             <ul className="mt-5 space-y-3 text-[14px] text-white/75">
               <li>
-                <a href={siteConfig.phoneHref} className="hover:text-sunny">
+                <a href={siteConfig.phoneHref} className="hover:text-brand-accent">
                   {siteConfig.phone}
                 </a>
               </li>
               <li>
-                <a href={`mailto:${siteConfig.email}`} className="hover:text-sunny">
+                <a href={`mailto:${siteConfig.email}`} className="hover:text-brand-accent">
                   {siteConfig.email}
                 </a>
               </li>

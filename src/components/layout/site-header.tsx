@@ -94,8 +94,8 @@ export function SiteHeader() {
                 buttonVariants({ size: "sm" }),
                 "h-9 shrink-0 rounded-xl px-4 text-[13px] font-semibold",
                 overHero
-                  ? "border-white/30 bg-sunny text-white hover:bg-[#ff8d5c]"
-                  : "bg-sunny text-white hover:bg-[#ff8d5c]"
+                  ? "border-white/25 bg-white text-primary hover:bg-white/90"
+                  : "bg-primary text-primary-foreground hover:bg-primary/90"
               )}
             >
               Консультация

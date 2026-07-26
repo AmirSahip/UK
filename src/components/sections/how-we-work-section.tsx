@@ -10,11 +10,11 @@ type HowWeWorkSectionProps = {
 };
 
 const tones = [
-  "border-sky/40 bg-sky/15 text-primary",
-  "border-brand-accent/40 bg-brand-accent/15 text-[#0b7a55]",
-  "border-sunny/40 bg-sunny/15 text-[#c2410c]",
-  "border-[#fbbf24]/50 bg-[#fbbf24]/20 text-[#a16207]",
-  "border-primary/25 bg-secondary text-primary",
+  "border-primary/20 bg-primary/8 text-primary",
+  "border-brand-accent/25 bg-brand-accent/10 text-brand-accent",
+  "border-primary/15 bg-secondary text-primary",
+  "border-brand-accent/20 bg-accent text-brand-accent",
+  "border-primary/20 bg-primary/8 text-primary",
 ] as const;
 
 export function HowWeWorkSection({ tone = "mint" }: HowWeWorkSectionProps) {

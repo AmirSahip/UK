@@ -17,18 +17,18 @@ export function ContactCtaSection({ lead = false }: { lead?: boolean }) {
       )}
     >
       <div
-        className="absolute inset-0 bg-[linear-gradient(135deg,#0e5ca8_0%,#1478c8_42%,#1ec98a_100%)]"
+        className="absolute inset-0 bg-[linear-gradient(135deg,#155a96_0%,#1a6fad_48%,#2a9d78_100%)]"
         aria-hidden
       />
       <div
-        className="pointer-events-none absolute -right-16 top-10 size-64 rounded-full bg-sunny/30 blur-3xl"
+        className="pointer-events-none absolute -right-16 top-10 size-64 rounded-full bg-white/10 blur-3xl"
         aria-hidden
       />
       <div
-        className="pointer-events-none absolute -left-10 bottom-0 size-72 rounded-full bg-sky/25 blur-3xl"
+        className="pointer-events-none absolute -left-10 bottom-0 size-72 rounded-full bg-brand-accent/20 blur-3xl"
         aria-hidden
       />
-      <div className="pointer-events-none absolute inset-0 bg-dot-grid opacity-20" aria-hidden />
+      <div className="pointer-events-none absolute inset-0 bg-dot-grid opacity-15" aria-hidden />
 
       <div className="relative mx-auto grid max-w-6xl gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:items-end lg:gap-16 lg:px-8">
         <FadeIn className="lg:col-span-7">
@@ -47,7 +47,7 @@ export function ContactCtaSection({ lead = false }: { lead?: boolean }) {
               href={`mailto:${siteConfig.email}?subject=Заявка на консультацию`}
               className={cn(
                 buttonVariants({ size: "lg" }),
-                "h-12 rounded-xl bg-sunny px-8 text-[15px] font-semibold text-white hover:bg-[#ff8d5c] hover:scale-[1.02]"
+                "h-12 rounded-xl bg-white px-8 text-[15px] font-semibold text-primary hover:bg-white/90 hover:scale-[1.02]"
               )}
             >
               Оставить заявку

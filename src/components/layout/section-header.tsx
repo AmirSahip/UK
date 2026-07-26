@@ -31,7 +31,7 @@ export function SectionHeader({
           )}
         >
           <span
-            className="size-2.5 rotate-45 bg-brand-accent shadow-[0_0_0_4px_rgba(30,201,138,0.18)]"
+            className="size-2.5 rotate-45 bg-brand-accent/90 shadow-[0_0_0_3px_rgba(42,157,120,0.12)]"
             aria-hidden
           />
           <p className="text-[12px] font-semibold uppercase tracking-[0.14em] text-primary/80">
