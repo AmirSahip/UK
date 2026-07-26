@@ -12,7 +12,7 @@ import { buttonVariants } from "@/components/ui/button";
 import { siteConfig, stats } from "@/lib/site-data";
 import { cn } from "@/lib/utils";
 
-const HERO_IMAGE = "/images/hero-residential.jpg";
+const HERO_IMAGE = "/images/hero-residential.png";
 
 const statColors = [
   "text-primary",
@@ -153,7 +153,7 @@ export function HeroSection() {
             </p>
           </FadeIn>
 
-          <div className="mt-14 grid grid-cols-2 gap-4 sm:grid-cols-4 sm:gap-5 lg:mt-16">
+          <div className="mt-14 grid grid-cols-1 gap-4 sm:grid-cols-3 sm:gap-5 lg:mt-16">
             {stats.map((stat, index) => (
               <FadeIn key={stat.label} delay={index * 0.08}>
                 <div className="rounded-2xl border border-white/80 bg-white/80 p-5 shadow-[0_10px_30px_-18px_rgba(14,92,168,0.35)] backdrop-blur-sm transition-transform duration-300 hover:-translate-y-1 sm:p-6">

@@ -77,7 +77,7 @@ export function ContactCtaSection({ lead = false }: { lead?: boolean }) {
                 </a>
               </dd>
             </div>
-            <div className="border-b border-white/15 px-6 py-5">
+            <div className="px-6 py-5">
               <dt className="text-[11px] font-semibold uppercase tracking-[0.12em] text-white/65">
                 Email
               </dt>
@@ -88,14 +88,6 @@ export function ContactCtaSection({ lead = false }: { lead?: boolean }) {
                 >
                   {siteConfig.email}
                 </a>
-              </dd>
-            </div>
-            <div className="px-6 py-5">
-              <dt className="text-[11px] font-semibold uppercase tracking-[0.12em] text-white/65">
-                Офис
-              </dt>
-              <dd className="mt-2 text-[15px] leading-relaxed text-white/85">
-                {siteConfig.address}
               </dd>
             </div>
           </dl>

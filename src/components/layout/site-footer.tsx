@@ -58,7 +58,6 @@ export function SiteFooter() {
                   {siteConfig.email}
                 </a>
               </li>
-              <li className="leading-relaxed">{siteConfig.address}</li>
             </ul>
           </div>
         </div>
