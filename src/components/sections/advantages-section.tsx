@@ -5,20 +5,20 @@ import { advantages } from "@/lib/site-data";
 import { cn } from "@/lib/utils";
 
 const iconLooks = [
-  "bg-sky/15 text-primary ring-sky/30 group-hover:bg-primary group-hover:text-white",
-  "bg-brand-accent/15 text-[#0b7a55] ring-brand-accent/30 group-hover:bg-brand-accent group-hover:text-brand-accent-foreground",
-  "bg-sunny/15 text-[#c2410c] ring-sunny/30 group-hover:bg-sunny group-hover:text-white",
-  "bg-[#fbbf24]/20 text-[#a16207] ring-[#fbbf24]/40 group-hover:bg-[#fbbf24] group-hover:text-[#422006]",
-  "bg-secondary text-primary ring-primary/15 group-hover:bg-primary group-hover:text-white",
-  "bg-accent text-[#0b7a55] ring-brand-accent/25 group-hover:bg-brand-accent group-hover:text-brand-accent-foreground",
+  "bg-primary/10 text-primary ring-primary/15 group-hover:bg-primary group-hover:text-white",
+  "bg-brand-accent/10 text-brand-accent ring-brand-accent/20 group-hover:bg-brand-accent group-hover:text-white",
+  "bg-secondary text-primary ring-primary/10 group-hover:bg-primary group-hover:text-white",
+  "bg-accent text-brand-accent ring-brand-accent/15 group-hover:bg-brand-accent group-hover:text-white",
+  "bg-primary/10 text-primary ring-primary/15 group-hover:bg-primary group-hover:text-white",
+  "bg-brand-accent/10 text-brand-accent ring-brand-accent/20 group-hover:bg-brand-accent group-hover:text-white",
 ] as const;
 
 const barLooks = [
   "bg-primary",
   "bg-brand-accent",
-  "bg-sunny",
-  "bg-[#fbbf24]",
-  "bg-sky",
+  "bg-primary/70",
+  "bg-brand-accent/80",
+  "bg-primary",
   "bg-brand-accent",
 ] as const;
 
@@ -33,7 +33,7 @@ export function AdvantagesSection() {
             description="Опыт, скорость и понятные процессы. Без сухой бюрократии: жители чувствуют заботу, УК видит результат."
             className="mb-0 lg:mb-0 lg:max-w-md"
           />
-          <div className="mt-10 hidden border-l-[3px] border-sunny pl-5 lg:block">
+          <div className="mt-10 hidden border-l-[3px] border-brand-accent/60 pl-5 lg:block">
             <p className="text-[15px] leading-relaxed text-muted-foreground">
               Работаем так, чтобы двор был живым, а заявки закрывались быстрее, чем остывает кофе.
             </p>
@@ -63,7 +63,7 @@ export function AdvantagesSection() {
                   <div className="flex items-start justify-between gap-4">
                     <div
                       className={cn(
-                        "flex size-14 items-center justify-center rounded-2xl ring-1 transition-all duration-300 group-hover:rotate-3 group-hover:scale-105",
+                        "flex size-14 items-center justify-center rounded-2xl ring-1 transition-all duration-300 group-hover:scale-[1.03]",
                         iconLooks[index % iconLooks.length]
                       )}
                     >

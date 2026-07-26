@@ -54,35 +54,35 @@
 }
 
 :root {
-  --background: #f6fbff;
+  --background: #f7fafc;
   --foreground: #1c2a38;
   --card: #ffffff;
   --card-foreground: #1c2a38;
   --popover: #ffffff;
   --popover-foreground: #1c2a38;
-  --primary: #0e5ca8;
+  --primary: #155a96;
   --primary-foreground: #ffffff;
-  --secondary: #e8f4ff;
-  --secondary-foreground: #0e5ca8;
-  --muted: #eef7fc;
-  --muted-foreground: #5a6b7c;
-  --accent: #dff7ee;
-  --accent-foreground: #0b7a55;
-  --brand-accent: #1ec98a;
-  --brand-accent-foreground: #053525;
-  --sunny: #ff7a45;
+  --secondary: #eef4fa;
+  --secondary-foreground: #155a96;
+  --muted: #f1f5f9;
+  --muted-foreground: #5b6b7c;
+  --accent: #e8f4ef;
+  --accent-foreground: #1a6b52;
+  --brand-accent: #2a9d78;
+  --brand-accent-foreground: #ffffff;
+  --sunny: #155a96;
   --sunny-foreground: #ffffff;
-  --sky: #38bdf8;
+  --sky: #5ba3d0;
   --destructive: oklch(0.577 0.245 27.325);
-  --border: #d5e4f0;
-  --input: #d5e4f0;
-  --ring: #0e5ca8;
-  --chart-1: #0e5ca8;
-  --chart-2: #1ec98a;
-  --chart-3: #ff7a45;
-  --chart-4: #38bdf8;
-  --chart-5: #fbbf24;
-  --radius: 0.75rem;
+  --border: #dce5ee;
+  --input: #dce5ee;
+  --ring: #155a96;
+  --chart-1: #155a96;
+  --chart-2: #2a9d78;
+  --chart-3: #5ba3d0;
+  --chart-4: #3d7eb0;
+  --chart-5: #1a6b52;
+  --radius: 0.65rem;
   --sidebar: oklch(0.985 0 0);
   --sidebar-foreground: oklch(0.145 0 0);
   --sidebar-primary: oklch(0.205 0 0);
@@ -134,9 +134,8 @@
   body {
     @apply bg-background text-foreground text-[15px] leading-relaxed;
     background-image:
-      radial-gradient(ellipse 80% 50% at 0% -10%, rgba(56, 189, 248, 0.18), transparent 55%),
-      radial-gradient(ellipse 60% 40% at 100% 0%, rgba(30, 201, 138, 0.14), transparent 50%),
-      radial-gradient(ellipse 50% 30% at 50% 100%, rgba(255, 122, 69, 0.08), transparent 45%);
+      radial-gradient(ellipse 70% 45% at 0% -5%, rgba(21, 90, 150, 0.08), transparent 55%),
+      radial-gradient(ellipse 55% 35% at 100% 0%, rgba(42, 157, 120, 0.07), transparent 50%);
     background-attachment: fixed;
   }
   html {
@@ -152,35 +151,31 @@
 @layer utilities {
   .bg-atmosphere-sky {
     background:
-      radial-gradient(circle at 12% 20%, rgba(56, 189, 248, 0.22), transparent 42%),
-      radial-gradient(circle at 88% 10%, rgba(30, 201, 138, 0.18), transparent 38%),
-      linear-gradient(180deg, #eef8ff 0%, #f7fcff 55%, #ffffff 100%);
+      radial-gradient(circle at 15% 15%, rgba(91, 163, 208, 0.12), transparent 45%),
+      linear-gradient(180deg, #f3f7fb 0%, #f8fafc 55%, #ffffff 100%);
   }
 
   .bg-atmosphere-mint {
     background:
-      radial-gradient(circle at 80% 30%, rgba(30, 201, 138, 0.2), transparent 45%),
-      radial-gradient(circle at 10% 80%, rgba(56, 189, 248, 0.14), transparent 40%),
-      linear-gradient(165deg, #f0fbf6 0%, #f7fbff 55%, #ffffff 100%);
+      radial-gradient(circle at 85% 20%, rgba(42, 157, 120, 0.1), transparent 45%),
+      linear-gradient(165deg, #f4f8f6 0%, #f8fafc 55%, #ffffff 100%);
   }
 
   .bg-atmosphere-sun {
     background:
-      radial-gradient(circle at 20% 0%, rgba(255, 122, 69, 0.16), transparent 40%),
-      radial-gradient(circle at 90% 60%, rgba(251, 191, 36, 0.14), transparent 40%),
-      linear-gradient(180deg, #fff7f1 0%, #f7fbff 60%, #ffffff 100%);
+      radial-gradient(circle at 20% 0%, rgba(21, 90, 150, 0.08), transparent 42%),
+      linear-gradient(180deg, #f5f8fb 0%, #f8fafc 60%, #ffffff 100%);
   }
 
   .bg-dot-grid {
-    background-image: radial-gradient(rgba(14, 92, 168, 0.09) 1px, transparent 1px);
-    background-size: 22px 22px;
+    background-image: radial-gradient(rgba(21, 90, 150, 0.06) 1px, transparent 1px);
+    background-size: 24px 24px;
   }
 
   .text-gradient-fun {
-    background: linear-gradient(120deg, #0e5ca8 0%, #1ec98a 55%, #ff7a45 120%);
+    background: linear-gradient(120deg, #155a96 0%, #2a9d78 100%);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
   }
-
 }

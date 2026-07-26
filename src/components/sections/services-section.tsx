@@ -37,11 +37,9 @@ export function ServicesSection({ lead = false, limit }: ServicesSectionProps) {
         {items.map((service, index) => {
           const Icon = service.icon;
           const iconTone =
-            index % 3 === 0
-              ? "bg-sky/15 text-primary ring-sky/25 group-hover:bg-primary group-hover:text-white"
-              : index % 3 === 1
-                ? "bg-brand-accent/15 text-[#0b7a55] ring-brand-accent/25 group-hover:bg-brand-accent group-hover:text-brand-accent-foreground"
-                : "bg-sunny/15 text-[#c2410c] ring-sunny/25 group-hover:bg-sunny group-hover:text-white";
+            index % 2 === 0
+              ? "bg-primary/10 text-primary ring-primary/15 group-hover:bg-primary group-hover:text-white"
+              : "bg-brand-accent/10 text-brand-accent ring-brand-accent/20 group-hover:bg-brand-accent group-hover:text-white";
           return (
             <FadeIn key={service.title} delay={(index % 6) * 0.04}>
               <SurfaceCard
@@ -50,7 +48,7 @@ export function ServicesSection({ lead = false, limit }: ServicesSectionProps) {
               >
                 <div className="flex items-start justify-between gap-4">
                   <div
-                    className={`flex size-14 items-center justify-center rounded-2xl ring-1 transition-all duration-300 group-hover:rotate-3 group-hover:scale-105 ${iconTone}`}
+                    className={`flex size-14 items-center justify-center rounded-2xl ring-1 transition-all duration-300 group-hover:scale-[1.03] ${iconTone}`}
                   >
                     <Icon className="size-6 stroke-[1.5]" aria-hidden />
                   </div>

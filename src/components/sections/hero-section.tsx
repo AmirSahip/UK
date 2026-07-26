@@ -17,8 +17,7 @@ const HERO_IMAGE = "/images/hero-residential.png";
 const statColors = [
   "text-primary",
   "text-brand-accent",
-  "text-sunny",
-  "text-sky",
+  "text-primary",
 ] as const;
 
 export function HeroSection() {
@@ -59,7 +58,7 @@ export function HeroSection() {
           aria-hidden
         />
         <div
-          className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-brand-accent/25 to-transparent"
+          className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-primary/20 to-transparent"
           aria-hidden
         />
 
@@ -103,14 +102,14 @@ export function HeroSection() {
                 href="/contacts"
                 className={cn(
                   buttonVariants({ size: "lg" }),
-                  "h-12 rounded-xl bg-sunny px-8 text-[15px] font-semibold text-sunny-foreground hover:bg-[#ff8d5c] hover:scale-[1.02]"
+                  "h-12 rounded-xl bg-white px-8 text-[15px] font-semibold text-primary hover:bg-white/90 hover:scale-[1.02]"
                 )}
               >
                 Получить консультацию
               </Link>
               <Link
                 href="/services"
-                className="inline-flex items-center gap-2 text-[15px] font-semibold text-white transition-all hover:gap-3 hover:text-brand-accent"
+                className="inline-flex items-center gap-2 text-[15px] font-semibold text-white transition-all hover:gap-3 hover:text-white/80"
               >
                 Наши услуги
                 <ArrowRight className="size-4" aria-hidden />
@@ -141,7 +140,7 @@ export function HeroSection() {
         <Container className="relative py-16 sm:py-20 lg:py-24">
           <FadeIn>
             <p className="inline-flex items-center gap-2 text-[12px] font-semibold uppercase tracking-[0.14em] text-primary/80">
-              <span className="size-2.5 rotate-45 bg-sunny" aria-hidden />
+              <span className="size-2.5 rotate-45 bg-brand-accent" aria-hidden />
               Эксплуатация с настроением
             </p>
             <h2 className="mt-4 max-w-2xl font-heading text-3xl font-semibold tracking-[-0.03em] text-primary sm:text-4xl">
