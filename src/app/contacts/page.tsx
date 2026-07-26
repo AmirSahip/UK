@@ -5,7 +5,7 @@ import { ContactCtaSection } from "@/components/sections/contact-cta-section";
 export const metadata: Metadata = {
   title: "Контакты",
   description:
-    "Связаться со «Статус-Дом»: телефон, email и офис в Алматы. Заявка на консультацию.",
+    "Связаться со «Статус-Дом»: телефон и email. Заявка на консультацию.",
 };
 
 export default function ContactsPage() {
