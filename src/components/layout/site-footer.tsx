@@ -54,8 +54,13 @@ export function SiteFooter() {
                 </a>
               </li>
               <li>
-                <a href={`mailto:${siteConfig.email}`} className="hover:text-brand-accent">
-                  {siteConfig.email}
+                <a
+                  href={siteConfig.whatsappHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-brand-accent"
+                >
+                  {siteConfig.whatsapp}
                 </a>
               </li>
             </ul>
