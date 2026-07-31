@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 import { Container } from "@/components/layout/container";
+import { SiteLogo } from "@/components/layout/site-logo";
 import { navItems, siteConfig } from "@/lib/site-data";
 
 export function SiteFooter() {
@@ -16,10 +17,8 @@ export function SiteFooter() {
       <Container className="relative py-16 lg:py-20">
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-8">
           <div className="lg:col-span-4">
-            <p className="font-heading text-[16px] font-semibold tracking-[-0.02em]">
-              {siteConfig.name}
-            </p>
-            <p className="mt-4 max-w-sm text-[14px] leading-relaxed text-white/70">
+            <SiteLogo compact variant="light" className="gap-3" />
+            <p className="mt-5 max-w-sm text-[14px] leading-relaxed text-white/70">
               Обслуживаем жилые комплексы так, чтобы во дворе было зелено, а в заявках — порядок
               и скорость.
             </p>

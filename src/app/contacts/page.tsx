@@ -5,7 +5,7 @@ import { ContactCtaSection } from "@/components/sections/contact-cta-section";
 export const metadata: Metadata = {
   title: "Контакты",
   description:
-    "Связаться со «Статус-Дом»: телефон и WhatsApp. Заявка на консультацию.",
+    "Связаться с MGM Service Company: телефон и WhatsApp. Заявка на консультацию.",
 };
 
 export default function ContactsPage() {

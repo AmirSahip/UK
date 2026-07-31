@@ -7,7 +7,7 @@ import { HowWeWorkSection } from "@/components/sections/how-we-work-section";
 export const metadata: Metadata = {
   title: "О компании",
   description:
-    "«Статус-Дом» — эксплуатация жилых комплексов в Алматы: процессы и стандарты обслуживания.",
+    "MGM Service Company — эксплуатация жилых комплексов в Алматы: процессы и стандарты обслуживания.",
 };
 
 export default function AboutPage() {

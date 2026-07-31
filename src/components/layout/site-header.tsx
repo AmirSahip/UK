@@ -6,6 +6,7 @@ import { Menu, Phone, X } from "lucide-react";
 import { useEffect, useState } from "react";
 
 import { Container } from "@/components/layout/container";
+import { SiteLogo } from "@/components/layout/site-logo";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { navItems, siteConfig } from "@/lib/site-data";
 import { cn } from "@/lib/utils";
@@ -42,16 +43,12 @@ export function SiteHeader() {
     >
       <Container>
         <div className="flex h-14 items-center gap-4 lg:gap-6">
-          <Link
-            href="/"
-            className={cn(
-              "shrink-0 font-heading text-[15px] font-semibold tracking-[-0.02em] transition-colors",
-              overHero ? "text-white" : "text-primary"
-            )}
+          <SiteLogo
+            compact
+            variant={overHero ? "light" : "dark"}
+            priority
             onClick={() => setOpen(false)}
-          >
-            {siteConfig.name}
-          </Link>
+          />
 
           <nav
             className="hidden min-w-0 flex-1 items-center justify-center gap-5 lg:flex xl:gap-7"

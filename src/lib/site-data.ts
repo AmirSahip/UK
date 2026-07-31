@@ -14,6 +14,7 @@ import {
   Headset,
   Leaf,
   Plug,
+  Scale,
   Settings,
   Sparkles,
   Thermometer,
@@ -23,7 +24,8 @@ import {
 } from "lucide-react";
 
 export const siteConfig = {
-  name: "Статус-Дом",
+  name: "MGM Service Company",
+  shortName: "MGM",
   tagline: "Управление и обслуживание жилых комплексов",
   phone: "+7 708 569 3743",
   phoneHref: "tel:+77085693743",
@@ -197,6 +199,12 @@ export const services: ServiceItem[] = [
     title: "Контроль котельной",
     description: "Надзор за работой котельного оборудования и инженерных узлов теплоснабжения.",
     icon: Flame,
+  },
+  {
+    title: "Юрист",
+    description:
+      "Юридическое сопровождение УК и ОСИ: договоры, претензии, взыскание задолженностей, споры с подрядчиками и консультации по жилищному законодательству.",
+    icon: Scale,
   },
 ];
 
