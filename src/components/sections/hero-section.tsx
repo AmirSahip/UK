@@ -7,9 +7,10 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 
 import { Container } from "@/components/layout/container";
+import { SiteLogo } from "@/components/layout/site-logo";
 import { FadeIn } from "@/components/motion/fade-in";
 import { buttonVariants } from "@/components/ui/button";
-import { siteConfig, stats } from "@/lib/site-data";
+import { stats } from "@/lib/site-data";
 import { cn } from "@/lib/utils";
 
 const HERO_IMAGE = "/images/hero-residential.png";
@@ -64,14 +65,13 @@ export function HeroSection() {
 
         <Container className="relative flex h-full flex-col justify-end pb-16 pt-28 sm:pb-20 lg:pb-24">
           <motion.div style={{ opacity: contentOpacity, y: contentY }}>
-            <motion.p
+            <motion.div
               initial={{ opacity: 0, y: 18, rotate: -1 }}
               animate={{ opacity: 1, y: 0, rotate: 0 }}
               transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
-              className="font-heading text-[2.75rem] font-semibold leading-none tracking-[-0.04em] text-white sm:text-5xl lg:text-6xl xl:text-[4.35rem]"
             >
-              {siteConfig.name}
-            </motion.p>
+              <SiteLogo compact size="lg" variant="light" href={null} priority />
+            </motion.div>
 
             <motion.h1
               initial={{ opacity: 0, y: 22 }}

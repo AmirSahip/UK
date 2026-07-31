@@ -14,6 +14,7 @@ import {
   Headset,
   Leaf,
   Plug,
+  Scale,
   Settings,
   Sparkles,
   Thermometer,
@@ -23,11 +24,13 @@ import {
 } from "lucide-react";
 
 export const siteConfig = {
-  name: "Статус-Дом",
+  name: "MGM Service Company",
+  shortName: "MGM",
   tagline: "Управление и обслуживание жилых комплексов",
-  phone: "+7 (727) 259-45-67",
-  phoneHref: "tel:+77272594567",
-  email: "info@status-dom.kz",
+  phone: "+7 708 569 3743",
+  phoneHref: "tel:+77085693743",
+  whatsapp: "Написать в WhatsApp",
+  whatsappHref: "https://wa.me/77085693743",
 };
 
 export const navItems = [
@@ -197,6 +200,12 @@ export const services: ServiceItem[] = [
     description: "Надзор за работой котельного оборудования и инженерных узлов теплоснабжения.",
     icon: Flame,
   },
+  {
+    title: "Юрист",
+    description:
+      "Юридическое сопровождение УК и ОСИ: договоры, претензии, взыскание задолженностей, споры с подрядчиками и консультации по жилищному законодательству.",
+    icon: Scale,
+  },
 ];
 
 export const stats = [
@@ -226,6 +235,13 @@ export const projects: ProjectItem[] = [
     services:
       "Обслуживание инженерных сетей, МОП, территории, диспетчеризация заявок и круглосуточная аварийная поддержка",
     image: "/images/saxon-yard.png",
+  },
+  {
+    name: "ЖК «Lancashire»",
+    city: "Алматы",
+    services:
+      "Комплексное обслуживание инженерных систем, мест общего пользования и благоустроенной территории",
+    image: "/images/lancashire.png",
   },
   {
     name: "ЖК «Alma Villa»",

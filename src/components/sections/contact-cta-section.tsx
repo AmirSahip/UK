@@ -44,7 +44,9 @@ export function ContactCtaSection({ lead = false }: { lead?: boolean }) {
           </p>
           <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center">
             <Link
-              href={`mailto:${siteConfig.email}?subject=Заявка на консультацию`}
+              href={siteConfig.whatsappHref}
+              target="_blank"
+              rel="noopener noreferrer"
               className={cn(
                 buttonVariants({ size: "lg" }),
                 "h-12 rounded-xl bg-white px-8 text-[15px] font-semibold text-primary hover:bg-white/90 hover:scale-[1.02]"
@@ -79,14 +81,16 @@ export function ContactCtaSection({ lead = false }: { lead?: boolean }) {
             </div>
             <div className="px-6 py-5">
               <dt className="text-[11px] font-semibold uppercase tracking-[0.12em] text-white/65">
-                Email
+                WhatsApp
               </dt>
               <dd className="mt-2">
                 <a
-                  href={`mailto:${siteConfig.email}`}
+                  href={siteConfig.whatsappHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="text-[17px] font-medium text-white hover:underline"
                 >
-                  {siteConfig.email}
+                  {siteConfig.whatsapp}
                 </a>
               </dd>
             </div>

@@ -5,7 +5,7 @@ import { ProjectsSection } from "@/components/sections/projects-section";
 
 export const metadata: Metadata = {
   title: "Наши объекты",
-  description: "Жилые комплексы в Алматы и области, которые обслуживает «Статус-Дом».",
+  description: "Жилые комплексы в Алматы и области, которые обслуживает MGM Service Company.",
 };
 
 export default function ProjectsPage() {
